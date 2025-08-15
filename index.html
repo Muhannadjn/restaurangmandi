@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mandi Restaurang Bäckebol - Äkta Jemenitisk Mat</title>
+  <meta name="description" content="Välkommen till Mandi Restaurang Bäckebol. Njut av äkta jemenitisk mat med våra specialiteter som Mandi kyckling, lamm och familjerätter. Beställ online eller besök oss på Backa Bil 7, Göteborg.">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mandi Restaurang Bäckebol - Äkta Jemenitisk Mat">
+  <meta property="og:description" content="Välkommen till Mandi Restaurang Bäckebol. Njut av äkta jemenitisk mat med våra specialiteter som Mandi kyckling, lamm och familjerätter.">
+  <meta property="og:url" content="https://mandirestaurang.se">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mandi Restaurang Bäckebol - Äkta Jemenitisk Mat">
+  <meta name="twitter:description" content="Välkommen till Mandi Restaurang Bäckebol. Njut av äkta jemenitisk mat med våra specialiteter som Mandi kyckling, lamm och familjerätter.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">Mandi Restaurang</div>
+      <nav class="nav-menu">
+        <a href="#home" class="nav-link">Hem</a>
+        <a href="#menu" class="nav-link">Meny</a>
+        <a href="#about" class="nav-link">Om Oss</a>
+        <a href="#contact" class="nav-link">Kontakt</a>
+      </nav>
+      <button class="hamburger" aria-label="Öppna meny">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Mandi Restaurang Bäckebol</h1>
+      <p>Äkta jemenitisk mat med kärlek och tradition</p>
+      <div class="btn-row">
+        <a href="#menu" class="btn btn-primary">Se Meny</a>
+        <a href="tel:+46735136002" class="btn btn-secondary">Ring Oss</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="menu-section">
+    <div class="container">
+      <h2>Vår Meny</h2>
+
+      <!-- Category Navigation -->
+      <div class="category-nav">
+        <button class="category-btn active" data-category="all">Alla Rätter</button>
+        <button class="category-btn" data-category="mandi">Mandi Rätter</button>
+        <button class="category-btn" data-category="familje">Familjerätter</button>
+        <button class="category-btn" data-category="combo">Combo Rätter</button>
+        <button class="category-btn" data-category="pizza">Pizzor</button>
+        <button class="category-btn" data-category="tillbehor">Smårätt</button>
+        <button class="category-btn" data-category="drycker">Drycker</button>
+        <button class="category-btn" data-category="dessert">Desserter</button>
+      </div>
+
+      <!-- Menu Categories -->
+      <div class="menu-categories">
+        <!-- Mandi Rätter -->
+        <div class="menu-category" data-category="mandi">
+          <h3>Mandi Rätter</h3>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Mandi Halv Kyckling</h4>
+                  <span class="price">168 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Halvkyckling i tandoori. Serveras med mandiris och manditomatsås.</div>
+              </div>
+            </div>
+
+            
+
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Mandi Lammhals</h4>
+                  <span class="price">178 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Lammhals i tandoori. Serveras med mandiris och manditomatsås.</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Mandi Lammlägg</h4>
+                  <span class="price">198 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Lammlägg i tandoori. Serveras med mandiris och manditomatsås.</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Mansaf Lamm</h4>
+                  <span class="price">178 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Lammkött med ben. Serveras med yoghurtsoppa och ris.</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Kabsa Kyckling</h4>
+                  <span class="price">168 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Kyckling i kryddor. Serveras med kabsaris och tomatsås.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Familjerätter -->
+        <div class="menu-category" data-category="familje">
+          <h3>Familjerätter</h3>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>F1 - Familjerätt</h4>
+                  <span class="price">från 180 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Familjerätter med kött och mandi ris.</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>F2 - Familjerätt</h4>
+                  <span class="price">från 280 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Familjerätter med kyckling och mandi ris.</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>F3 - Familjerätt</h4>
+                  <span class="price">från 380 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Familjerätter med lamm och mandi ris.</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>F4 - Familjerätt</h4>
+                  <span class="price">från 480 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Familjerätter med blandad kött och mandi ris.</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>F5 - Familjerätt</h4>
+                  <span class="price">från 580 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Familjerätter med kött, kyckling och lamm med mandi ris.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Combo Rätter -->
+        <div class="menu-category" data-category="combo">
+          <h3>Combo Rätter</h3>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Combo 1 - Mandi Kyckling</h4>
+                  <span class="price">1 240 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">2 halva kycklingar med mandi ris, pommes frites, chicken nuggets, orientalisk sallad, hummus, baba ganoush, tzatziki, inlagda grönsaker, 4 tomatsåser, 1 liter ayran. Rekommenderas för 5-6 personer.</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Combo 2 - Mandi Lamm</h4>
+                  <span class="price">1 280 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">2 kg mandi lamm med ris, pommes frites, chicken nuggets, orientalisk sallad, hummus, baba ganoush, tzatziki, inlagda grönsaker, 4 tomatsåser, 1 liter ayran. Rekommenderas för 5-6 personer.</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Combo 3 - Mandi Mix</h4>
+                  <span class="price">1 320 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">2 halva kycklingar + 1 kg lamm med mandi ris, pommes frites, chicken nuggets, orientalisk sallad, hummus, baba ganoush, tzatziki, inlagda grönsaker, 4 tomatsåser, 1 liter ayran. Rekommenderas för 5-6 personer.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pizzor -->
+        <div class="menu-category" data-category="pizza">
+          <h3>Pizzor</h3>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Margherita</h4>
+                  <span class="price">från 78 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Tomatsås, ost. Pizzasallad ingår.</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Vesuvio</h4>
+                  <span class="price">från 88 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Tomatsås, ost, skinka. Pizzasallad ingår.</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Capricciosa</h4>
+                  <span class="price">från 98 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Tomatsås, ost, skinka, champinjoner. Pizzasallad ingår.</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Vegetale</h4>
+                  <span class="price">från 98 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Tomatsås, ost, champinjoner, lök, färska tomater, paprika, oliver. Pizzasallad ingår.</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Falafelpizza</h4>
+                  <span class="price">från 98 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Tomatsås, ost, falafel, gurka, tomat, isbergssallad, lök, feferoni, valfri sås. Pizzasallad ingår.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Smårätt -->
+        <div class="menu-category" data-category="tillbehor">
+          <h3>Smårätt</h3>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Pommes Frites</h4>
+                  <span class="price">35 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Krispiga pommes frites.</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Chicken Nuggets</h4>
+                  <span class="price">45 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">8 st chicken nuggets.</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Orientalisk Sallad</h4>
+                  <span class="price">40 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Färsk orientalisk sallad.</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Manditomatsås</h4>
+                  <span class="price">15 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Vår speciella manditomatsås.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Drycker -->
+        <div class="menu-category" data-category="drycker">
+          <h3>Drycker</h3>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Läsk</h4>
+                  <span class="price">25 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Cola, Fanta, Sprite.</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Ayran</h4>
+                  <span class="price">30 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Traditionell yoghurtdryck.</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Vatten</h4>
+                  <span class="price">15 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Kallslugen vatten.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Desserter -->
+        <div class="menu-category" data-category="dessert">
+          <h3>Desserter</h3>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Baklava</h4>
+                  <span class="price">45 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Traditionell baklava med nötter och honung.</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-content">
+                <div class="menu-item-header">
+                  <h4>Kunafa</h4>
+                  <span class="price">50 kr</span>
+                </div>
+                <button class="show-more" onclick="toggleDescription(this)">Visa mer</button>
+                <div class="description">Traditionell kunafa med ost och sirap.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <h2>Om Oss</h2>
+      <div class="about-content">
+        <p class="lead">Välkommen till Mandi Restaurang Bäckebol, där vi serverar äkta jemenitisk mat med passion och tradition. Vår specialitet är Mandi - en traditionell rätt med kryddad kyckling eller lamm serverad på aromatiskt ris.</p>
+        <p>Vi använder endast de finaste ingredienserna och traditionella recepten för att ge dig en autentisk smakupplevelse. Vårt kök är öppet och vi lagar allt från grunden med kärlek till den jemenitiska matkulturen.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2>Kontakta Oss</h2>
+      <div class="contact-info">
+        <div class="contact-item">
+          <h4>Telefon</h4>
+          <p><a href="tel:+46735136002">073-513 60 02</a></p>
+        </div>
+        <div class="contact-item">
+          <h4>Email</h4>
+          <p><a href="mailto:kontakt@mandi.nu?subject=Förfrågan från webbsidan&body=Hej Mandi Restaurang,%0D%0A%0D%0AJag skulle vilja...">kontakt@mandi.nu</a></p>
+        </div>
+        <div class="contact-item">
+          <h4>Adress</h4>
+          <p>Backa Bil 7<br>
+          422 46 Hisings Backa<br>
+          Göteborg</p>
+        </div>
+        <div class="contact-item">
+          <h4>Kontaktperson</h4>
+          <p>Walid Hamed</p>
+        </div>
+        <div class="contact-item">
+          <h4>Företagsinformation</h4>
+          <p>Myside Göteborg AB<br>
+          Org.nr: 559131-3159</p>
+        </div>
+        <div class="contact-item">
+          <h4>Öppettider</h4>
+          <p>Måndag-Torsdag: 11:00-22:00<br>
+          Fredag-Lördag: 11:00-23:00<br>
+          Söndag: 12:00-22:00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2024 Mandi Restaurang Bäckebol. Alla rättigheter förbehållna.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
